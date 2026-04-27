@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TestingDemo.Api.Contracts\TestingDemo.Api.Contracts.csproj" />
+    <ProjectReference Include="..\TestingDemo.Services.Models\TestingDemo.Services.Models.csproj" />
+    <ProjectReference Include="..\TestingDemo.Storage.StorageModels\TestingDemo.Storage.StorageModels.csproj" />
+  </ItemGroup>
+
+</Project>
