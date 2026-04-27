@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestingDemo.Api", "StefanPipelinesDemo\TestingDemo.Api.csproj", "{111F9F29-5C8C-4196-B06E-0E9D0CDA986B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestingDemo.Api", "TestingDemo.Api\TestingDemo.Api.csproj", "{111F9F29-5C8C-4196-B06E-0E9D0CDA986B}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestingDemo.Services", "TestingDemo.Services\TestingDemo.Services.csproj", "{2D511203-A020-497B-9EFF-43BC313349B3}"
 EndProject

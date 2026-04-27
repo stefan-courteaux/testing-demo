@@ -16,7 +16,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\StefanPipelinesDemo\TestingDemo.Api.csproj" />
+    <ProjectReference Include="..\TestingDemo.Api\TestingDemo.Api.csproj" />
   </ItemGroup>
 
   <ItemGroup>
